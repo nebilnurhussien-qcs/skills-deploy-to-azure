@@ -9,7 +9,7 @@ on:
 env:
   IMAGE_REGISTRY_URL: ghcr.io
   DOCKER_IMAGE_NAME: nebilnurhussien-qcs-azure-ttt
-  AZURE_WEBAPP_NAME: nebilnurhussien-qcs-ttt-app
+  AZURE_WEBAPP_NAME: nebilnurhussien-ttt-app
 
 jobs:
   build:
